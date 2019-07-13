@@ -1,6 +1,6 @@
 **_Bank loan, investment, [pro business plans](http://business-plans.com/), expert supportive team, enough resources, etc should be in your consideration if you want to start a business._**
 
-![pro business plans](C:\Users\bozlu\Desktop\Fiverr\July 2019\60 contents\images\pro business plan.png)
+![pro business plans](https://cdn.pixabay.com/photo/2016/02/19/11/19/office-1209640_1280.jpg)
 
 People are getting more involved in businesses these days than jobs. The main reason behind it is entrepreneurship. The young generation is more interested in creating something creative and innovative. But only desire isn’t enough to start a business. You need organized plans to start and make a business successful.
 
