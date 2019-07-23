@@ -1,0 +1,15 @@
+The flowers in May symbolizes the innocence, loyalty, trust of someone’s heart which make them the best gifts for any occasion of this time of the year.
+
+May is the month of the year when nature decorates itself with the finest and numerous beautiful flowers. these May flowers give us a touch of Summer and remind us that happiness is on its way and winter is far behind. Some of these flowers are the rarest flowers in the world. 
+
+### May Flowers
+There are a number of [flowers that bloom in may](https://www.floraqueen.com/blog/flowers-that-bloom-in-may) you cannot count. But if you want to know about some special flowers, it obviously will include Iris, Lilacs, Peonies, Amaryllis, Pansies, Freesias, Heather, Magnolias, etc. Iris is a beautiful blue colour flower which is considered the birth flower of February. This beautiful name Iris is originated from Greek synonym for Rainbow. It symbolizes courage and wisdom. Magnolias are considered the symbols that spring is knocking at your door. The beautiful combination of the white and pink colour of this flower symbolizes the delight of anyone’s heart. It has a great ability to bear strong cold and heat. The beautiful combination of orange, red, white shades and pink of Amaeylllis are surely a treat to your eyes. They are originated from South America. The gorgeousness of this flower has given itself the name ‘The Easter lily’. Lilacs are considered a symbol of love and confidence. They have a beautiful fragrance which will help your heart to remove any kind of burden. Another special feature of this May flower is it can grow up to 10 feet long. Haven’t you heard about Freesias, the great combination of yellow, purple, pink, white and blue? These flowers symbolize your loyalty and trust to your loved ones and friends.
+
+### Bouquets
+The flowers blooming in May are considered the most beautiful flowers in the whole year. These are considered the best flowers to decorate your home and garden. Can you imagine how creative and wonderful a bouquet would be if is made of these flowers? The great combination of these flowers is sure to bring joy to anyone's heart and remove any kind of pain and anxiety. You can surprise anyone with these bouquets and remind them how special they are for you and you are always thinking about them. these royal bouquets are suitable for any kind of celebrations like birthday, anniversary, etc.
+
+### Flower Delivery Organization
+You might wonder how you would deliver your love through a flower bouquet from a distance. There are a number of flower delivery organizations which will ensure that they deliver these beautiful bouquets in the freshest and healthiest way. their own expert florists ensure that the bouquets remain as fresh as recently picking from the plants so that the freshness can make your special one’s heart full of joy and happiness.
+
+### Final Words
+If someone’s birthday is in may or anniversary is in May, you don’t need to worry about the gifts. The Mayflowers or a flower bouquet made of these May flowers will definitely enhance anyone’s mood on their big day.
